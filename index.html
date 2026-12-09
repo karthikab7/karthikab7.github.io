@@ -266,23 +266,17 @@
     </section>
 
     <section class="wrap" id="astronomy-toolkit" aria-labelledby="astronomy-toolkit-h">
-      <p class="eyebrow reveal">Research software</p>
-      <h2 id="astronomy-toolkit-h" class="reveal">Kalinova Astronomy Toolkit</h2>
-      <p class="section-lead reveal">My X-ray work with Chandra, XMM-Newton and NuSTAR motivates a practical software goal: make inputs, unit conventions and plot selections easy for a colleague to inspect. These standalone tools use synthetic examples; they do not reproduce or establish a research result.</p>
-      <div class="grid grid--2" style="margin-top:2rem">
-        <article class="card project reveal">
-          <div class="project__head"><h3>X-ray Light Curve Explorer</h3><span class="status status--active">Software · v0.2.0</span></div>
-          <img src="assets/img/toolkit/lightcurve-preview.png" alt="Synthetic time series with uncertainty bars and a reproducible time selection" width="1440" height="1650" loading="lazy" style="width:100%;border-radius:10px;margin:1rem 0">
-          <p>Inspect existing time/rate/error tables, audit invalid records and export an inclusive time interval with units, provenance and the exact plotted rows. No variability inference.</p>
-        </article>
-        <article class="card project reveal">
-          <div class="project__head"><h3>Optical Spectrum Explorer</h3><span class="status status--active">Software · v0.2.0</span></div>
-          <img src="assets/img/toolkit/optical-preview.png" alt="Synthetic Gaussian spectrum and an emission centroid above a declared constant continuum" width="1440" height="1650" loading="lazy" style="width:100%;border-radius:10px;margin:1rem 0">
-          <p>Inspect an explicitly documented wavelength/flux table, export a selected window and calculate a sampled emission-line centroid under a constant-continuum assumption. Measured spectra and supplied models are labelled separately; no automated fitting.</p>
-        </article>
-      </div>
-      <p style="margin-top:1.5rem"><a href="https://github.com/karthikab7/kalinova-astronomy-toolkit">Code, quick start and synthetic examples</a> · <a href="https://github.com/karthikab7/kalinova-astronomy-toolkit/blob/main/docs/methods.md">Formats, methods and validation</a> · <a href="https://karthikab7.github.io/kalinova/#astronomy-toolkit">Discuss a scoped pilot with Kalinova</a></p>
-      <p class="section-lead">Screenshots are static previews. Run the Python apps locally using the README instructions; no hosted interactive app is currently configured. The public research foundation includes my <a href="https://arxiv.org/abs/2106.13193">first-author Chandra study of NGC 3894</a>.</p>
+      <p class="eyebrow reveal">Research software · v0.3.0</p><h2 id="astronomy-toolkit-h" class="reveal">Kalinova Astronomy Workbench</h2>
+      <p class="section-lead reveal">My X-ray work with Chandra, XMM-Newton and NuSTAR motivates tools that make pixels, coordinate conventions and analysis choices easy to inspect. The new FITS workspace runs directly in your browser with synthetic examples.</p>
+      <article class="card project reveal" style="margin-top:1.5rem">
+        <div class="project__head"><h3>FITS Image Viewer</h3><span class="status status--active">Browser workspace</span></div>
+        <a href="https://karthikab7.github.io/kalinova-astronomy-toolkit/image.html"><img src="assets/img/toolkit/image-preview.png" alt="Synthetic optical FITS field and a circle region in the dark image workspace" width="1000" height="650" loading="lazy" style="width:100%;max-height:350px;object-fit:cover;border-radius:10px;margin:1rem 0"></a>
+        <p>Inspect 2D image HDUs, pixel values and supported celestial WCS; pan/zoom, adjust display stretches, draw circle/box regions and export raw pixel summaries with units and provenance. No source detection or calibrated photometry is claimed.</p>
+        <p style="margin-top:1rem"><a href="https://karthikab7.github.io/kalinova-astronomy-toolkit/image.html">Try an example</a> · <a href="https://karthikab7.github.io/kalinova-astronomy-toolkit/#support">Support matrix</a> · <a href="https://github.com/karthikab7/kalinova-astronomy-toolkit/blob/main/docs/image-viewer.md">Methods and numerical checks</a></p>
+      </article>
+      <div class="grid grid--2" style="margin-top:1rem"><article class="card project reveal"><h3>Light Curve Explorer · local Python</h3><p>Existing CSV time-series inspection and traceable interval exports. Binning, statistical tests and event extraction remain future work.</p><a href="https://karthikab7.github.io/kalinova-astronomy-toolkit/#local-tools">Launch locally</a></article><article class="card project reveal"><h3>Optical Spectrum Explorer · local Python</h3><p>Existing CSV spectrum inspection and a constant-continuum centroid. Viewing an existing spectrum is separate from extracting a new one.</p><a href="https://karthikab7.github.io/kalinova-astronomy-toolkit/#local-tools">Launch locally</a></article></div>
+      <p style="margin-top:1.5rem"><a href="https://karthikab7.github.io/kalinova-astronomy-toolkit/">Open the workbench</a> · <a href="https://github.com/karthikab7/kalinova-astronomy-toolkit">Canonical code and examples</a> · <a href="https://karthikab7.github.io/kalinova/#astronomy-toolkit">Discuss a pilot</a></p>
+      <p class="section-lead">Public research foundation: my <a href="https://arxiv.org/abs/2106.13193">first-author Chandra study of NGC 3894</a>. Demo images and coordinates are synthetic and do not reproduce or establish that study's results.</p>
     </section>
 
     <!-- ====================== CURRENTLY WORKING ON ====================== -->
